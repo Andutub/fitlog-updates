@@ -10,4 +10,4 @@ For Android 6 and newer. It isn't for iPhone.
 2. Open the file. Android asks to allow installs from your browser: turn that on and go back.
 3. Tap Install. On your phone it is called FitLog 2.
 
-What you log stays on your phone. FitLog only goes online to look here for new versions, and offers them to you by itself.
+What you log stays on your phone. FitLog goes online to look here for new versions, and offers them to you by itself. If you turn on Online in its settings, what you share and write to friends goes to a Google server, where they see it.

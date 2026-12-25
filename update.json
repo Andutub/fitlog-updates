@@ -1,13 +1,15 @@
 {
- "code": 59,
- "name": "5.9",
+ "code": 60,
+ "name": "6.0",
  "min": 23,
- "file": "FitLog-5.9.apk",
- "size": 678250,
- "sha256": "38b178bb1ad118827e2b59c1ba877b65b704476924a475a1051bebae4db524e8",
+ "file": "FitLog-6.0.apk",
+ "size": 707166,
+ "sha256": "318ec74b96720db28769f0f8077174f4d6a8506ebeb217e72d96a14241ab4b42",
  "notes": [
-  "Friends: share workouts, photos and words, write to each other, and train together while you see each other’s sets",
-  "It’s off until you turn it on: Settings → Online. While it’s off, FitLog works without internet as before",
-  "Only friends you add by code see anything"
+  "Phone notifications for messages and friend requests: Settings → Online",
+  "Group chats, and a weekly challenge with friends: the + in Friends",
+  "Send a routine to a friend, who saves it with one tap",
+  "My gyms: say what each place has, and workouts and swaps go by it",
+  "A lift that hasn’t gone up for weeks: a lighter week or another exercise"
  ]
 }
