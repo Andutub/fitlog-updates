@@ -1,14 +1,13 @@
 {
- "code": 65,
- "name": "6.5",
+ "code": 66,
+ "name": "6.6",
  "min": 23,
- "file": "RIVN-6.5.apk",
+ "file": "RIVN-6.6.apk",
  "size": 756985,
- "sha256": "13d5071e63a26a76311e15b53bd9de6e5326920e0de51e41ada6b338c188f1bb",
+ "sha256": "765b2d590762a48399e26f84a58def72f5f6cdbb88f72050220c252a11ee4836",
  "notes": [
-  "Fix a finished workout: open it and tap Edit. Weights, reps, day and length can all be changed.",
-  "Forgot to log one? Add a past workout from Start, your history or an empty day in the calendar. It’s filled in from last time.",
-  "The routine editor has fewer buttons. Supersets, warm-ups and quick fill are in each exercise’s menu.",
-  "Messages no longer cover the rest timer."
+  "Deleted something by mistake? Tap Undo. It works for workouts, routines, habits, gyms, photos and a workout you discard.",
+  "On long pages the main button stays at the bottom, in reach of your thumb.",
+  "Numbers, plates and dates fit better on small phones."
  ]
 }
