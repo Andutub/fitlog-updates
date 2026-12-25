@@ -1,11 +1,14 @@
 {
- "code": 52,
- "name": "5.2",
+ "code": 53,
+ "name": "5.3",
  "min": 23,
- "file": "FitLog-5.2.apk",
- "size": 573530,
- "sha256": "a76780eed4326dcc752d9c50e40804bd7143a1d5fc5d2b19a72793aa83078250",
+ "file": "FitLog-5.3.apk",
+ "size": 577745,
+ "sha256": "eaea6dbb16597e1b232dbc87008718fa8097b569ed8c5caa32ae56c289128aa0",
  "notes": [
-  "Settings → Updates now shows what’s new in the version you have"
+  "A new bottom bar in every design: it answers the moment you touch it, and nothing on it moves around",
+  "Slide your thumb along the bar to switch pages, or slide off to stay",
+  "Tap the page you are on to go back to its top",
+  "The bar steps aside for the keyboard, and the strip under it has its colour"
  ]
 }
