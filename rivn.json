@@ -1,14 +1,14 @@
 {
- "code": 63,
- "name": "6.3",
+ "code": 64,
+ "name": "6.4",
  "min": 23,
- "file": "RIVN-6.3.apk",
- "size": 744453,
- "sha256": "55563b04456436a017104a464d98e880c634b1aa0cfbb3abc2e29e4efc46bc24",
+ "file": "RIVN-6.4.apk",
+ "size": 752768,
+ "sha256": "661e9a0a45e87570bcf1861d25d362d91e1643903af3129c7741eab7dea3f5b3",
  "notes": [
-  "First start: say where you train and how many days, and your plan is ready. Or bring a backup.",
-  "Search finds any setting, exercise or page. Look for the magnifier next to the gear.",
-  "Settings and exercise menus show what you use most. The rest is under More.",
-  "Finish asks first when there are sets left."
+  "Text follows your phone’s text size, or pick your own in Settings, Look.",
+  "Better with TalkBack: buttons have names, and each set you log is said out loud.",
+  "Bigger places to tap, and messages stay until you’ve had time to read them.",
+  "With animations off on your phone, RIVN stays still too."
  ]
 }
