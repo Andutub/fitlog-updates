@@ -1,13 +1,13 @@
 {
- "code": 54,
- "name": "5.4",
+ "code": 55,
+ "name": "5.5",
  "min": 23,
- "file": "FitLog-5.4.apk",
- "size": 577807,
- "sha256": "00d8ede70bdaee84e31f69fc7182c74e9ec16e528bd6a7ce106aa0e13b595eb7",
+ "file": "FitLog-5.5.apk",
+ "size": 581967,
+ "sha256": "043e70094f592921d1b1fb2951676aad4951b56325f5c2127e018d2a0c879199",
  "notes": [
-  "The bar stays where it is: on every page, in a workout and while you edit a routine",
-  "Settings, Send FitLog: a link or a code that installs the app on someone else’s phone",
-  "The workout holds still while you type a weight"
+  "Settings are sorted into pages: Look, Workouts, Weights and units, Rest timer, Reminders, Privacy, Backup and data, Updates",
+  "The list shows what each one is set to",
+  "Back goes up one page, also from a sheet you opened in settings"
  ]
 }
