@@ -1,0 +1,12 @@
+{
+ "code": 61,
+ "name": "6.1",
+ "min": 23,
+ "file": "RIVN-6.1.apk",
+ "size": 727766,
+ "sha256": "566dfd38b93a3da60ac5fd2c843936618b27752a9b29bd4f307efa53ae537462",
+ "notes": [
+  "FitLog is now called RIVN, and has a new icon: five to choose from in Settings → Look",
+  "Still have FitLog 2 on this phone? RIVN brings everything over from it"
+ ]
+}

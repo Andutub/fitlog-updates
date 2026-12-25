@@ -1,15 +1,12 @@
 {
- "code": 60,
- "name": "6.0",
+ "code": 61,
+ "name": "6.1",
  "min": 23,
- "file": "FitLog-6.0.apk",
- "size": 707166,
- "sha256": "318ec74b96720db28769f0f8077174f4d6a8506ebeb217e72d96a14241ab4b42",
+ "file": "FitLog2-6.1.apk",
+ "size": 719574,
+ "sha256": "26b66e2e2203da11fca7b8a8ae5525a2d78c6e94026f00b52038dbc01330980c",
  "notes": [
-  "Phone notifications for messages and friend requests: Settings → Online",
-  "Group chats, and a weekly challenge with friends: the + in Friends",
-  "Send a routine to a friend, who saves it with one tap",
-  "My gyms: say what each place has, and workouts and swaps go by it",
-  "A lift that hasn’t gone up for weeks: a lighter week or another exercise"
+  "FitLog is now called RIVN, and has a new icon",
+  "This version moves everything over with one tap: workouts, photos, settings and your account"
  ]
 }
