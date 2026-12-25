@@ -1,0 +1,11 @@
+{
+ "code": 51,
+ "name": "5.1",
+ "min": 23,
+ "file": "FitLog-5.1.apk",
+ "size": 573530,
+ "sha256": "3a33666b2287dec29b333bf8b265cecf605399d71bd873f55ccd5b26573d044f",
+ "notes": [
+  "FitLog finds and installs new versions by itself"
+ ]
+}
