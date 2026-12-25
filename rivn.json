@@ -1,14 +1,14 @@
 {
- "code": 64,
- "name": "6.4",
+ "code": 65,
+ "name": "6.5",
  "min": 23,
- "file": "RIVN-6.4.apk",
- "size": 752768,
- "sha256": "661e9a0a45e87570bcf1861d25d362d91e1643903af3129c7741eab7dea3f5b3",
+ "file": "RIVN-6.5.apk",
+ "size": 756985,
+ "sha256": "13d5071e63a26a76311e15b53bd9de6e5326920e0de51e41ada6b338c188f1bb",
  "notes": [
-  "Text follows your phone’s text size, or pick your own in Settings, Look.",
-  "Better with TalkBack: buttons have names, and each set you log is said out loud.",
-  "Bigger places to tap, and messages stay until you’ve had time to read them.",
-  "With animations off on your phone, RIVN stays still too."
+  "Fix a finished workout: open it and tap Edit. Weights, reps, day and length can all be changed.",
+  "Forgot to log one? Add a past workout from Start, your history or an empty day in the calendar. It’s filled in from last time.",
+  "The routine editor has fewer buttons. Supersets, warm-ups and quick fill are in each exercise’s menu.",
+  "Messages no longer cover the rest timer."
  ]
 }
