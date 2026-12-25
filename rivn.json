@@ -1,13 +1,14 @@
 {
- "code": 62,
- "name": "6.2",
+ "code": 63,
+ "name": "6.3",
  "min": 23,
- "file": "RIVN-6.2.apk",
- "size": 736079,
- "sha256": "a3cb1192044983689e830500b0fe5825858ee1690b24813be5ecf2c95611396b",
+ "file": "RIVN-6.3.apk",
+ "size": 744453,
+ "sha256": "55563b04456436a017104a464d98e880c634b1aa0cfbb3abc2e29e4efc46bc24",
  "notes": [
-  "Logging a set is easier: big number keys with − and +, and one key that logs it.",
-  "In the list, your next set waits at the bottom with a big Log button. Exercises you’ve finished fold away.",
-  "Change a weight and the sets after it follow. A first time, RIVN asks for the weight."
+  "First start: say where you train and how many days, and your plan is ready. Or bring a backup.",
+  "Search finds any setting, exercise or page. Look for the magnifier next to the gear.",
+  "Settings and exercise menus show what you use most. The rest is under More.",
+  "Finish asks first when there are sets left."
  ]
 }
