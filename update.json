@@ -1,13 +1,12 @@
 {
- "code": 56,
- "name": "5.6",
+ "code": 57,
+ "name": "5.7",
  "min": 23,
- "file": "FitLog-5.6.apk",
- "size": 620471,
- "sha256": "c2068c7abfb38d5633a97d388518fab119f3f71c117f26a3cb2b05e7ab7f65ee",
+ "file": "FitLog-5.7.apk",
+ "size": 641133,
+ "sha256": "e72a37d96c065a462aca03a6cdbd0a22d3b1b962c5588c908be9b3c1e3ab2602",
  "notes": [
-  "Swap an exercise for today: FitLog suggests the same movement with dumbbells, a machine or nothing at all. Your routine stays as it is",
-  "The workout notification wears your design, and its buttons log the set, count reps, and pause or skip the rest",
-  "Sets you log there are in your workout, also while FitLog is closed"
+  "How to do it: moving pictures of 103 exercises, with the muscles that work and three short tips",
+  "Tap ? next to an exercise, or How it’s done in a workout. Slide on the picture to move it yourself"
  ]
 }
