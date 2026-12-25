@@ -1,12 +1,13 @@
 {
- "code": 57,
- "name": "5.7",
+ "code": 58,
+ "name": "5.8",
  "min": 23,
- "file": "FitLog-5.7.apk",
- "size": 641133,
- "sha256": "e72a37d96c065a462aca03a6cdbd0a22d3b1b962c5588c908be9b3c1e3ab2602",
+ "file": "FitLog-5.8.apk",
+ "size": 678250,
+ "sha256": "3aee7975cd6509b21eca64fbfd41884a3a558d17611f0a6a87ed3884287ce8f1",
  "notes": [
-  "How to do it: moving pictures of 103 exercises, with the muscles that work and three short tips",
-  "Tap ? next to an exercise, or How it’s done in a workout. Slide on the picture to move it yourself"
+  "If an update gets stuck, FitLog now says why and offers the download in your browser",
+  "If a workout is still running, the update page takes you to it",
+  "Reps left in the tank is easier to hit on small phones in Ledger and Deck"
  ]
 }
