@@ -1,14 +1,13 @@
 {
- "code": 53,
- "name": "5.3",
+ "code": 54,
+ "name": "5.4",
  "min": 23,
- "file": "FitLog-5.3.apk",
- "size": 577745,
- "sha256": "eaea6dbb16597e1b232dbc87008718fa8097b569ed8c5caa32ae56c289128aa0",
+ "file": "FitLog-5.4.apk",
+ "size": 577807,
+ "sha256": "00d8ede70bdaee84e31f69fc7182c74e9ec16e528bd6a7ce106aa0e13b595eb7",
  "notes": [
-  "A new bottom bar in every design: it answers the moment you touch it, and nothing on it moves around",
-  "Slide your thumb along the bar to switch pages, or slide off to stay",
-  "Tap the page you are on to go back to its top",
-  "The bar steps aside for the keyboard, and the strip under it has its colour"
+  "The bar stays where it is: on every page, in a workout and while you edit a routine",
+  "Settings, Send FitLog: a link or a code that installs the app on someone else’s phone",
+  "The workout holds still while you type a weight"
  ]
 }
