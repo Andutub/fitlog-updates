@@ -1,13 +1,13 @@
 {
- "code": 55,
- "name": "5.5",
+ "code": 56,
+ "name": "5.6",
  "min": 23,
- "file": "FitLog-5.5.apk",
- "size": 581967,
- "sha256": "043e70094f592921d1b1fb2951676aad4951b56325f5c2127e018d2a0c879199",
+ "file": "FitLog-5.6.apk",
+ "size": 620471,
+ "sha256": "c2068c7abfb38d5633a97d388518fab119f3f71c117f26a3cb2b05e7ab7f65ee",
  "notes": [
-  "Settings are sorted into pages: Look, Workouts, Weights and units, Rest timer, Reminders, Privacy, Backup and data, Updates",
-  "The list shows what each one is set to",
-  "Back goes up one page, also from a sheet you opened in settings"
+  "Swap an exercise for today: FitLog suggests the same movement with dumbbells, a machine or nothing at all. Your routine stays as it is",
+  "The workout notification wears your design, and its buttons log the set, count reps, and pause or skip the rest",
+  "Sets you log there are in your workout, also while FitLog is closed"
  ]
 }
