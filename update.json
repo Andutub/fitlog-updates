@@ -1,11 +1,11 @@
 {
- "code": 51,
- "name": "5.1",
+ "code": 52,
+ "name": "5.2",
  "min": 23,
- "file": "FitLog-5.1.apk",
+ "file": "FitLog-5.2.apk",
  "size": 573530,
- "sha256": "3a33666b2287dec29b333bf8b265cecf605399d71bd873f55ccd5b26573d044f",
+ "sha256": "a76780eed4326dcc752d9c50e40804bd7143a1d5fc5d2b19a72793aa83078250",
  "notes": [
-  "FitLog finds and installs new versions by itself"
+  "Settings → Updates now shows what’s new in the version you have"
  ]
 }
