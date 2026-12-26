@@ -1,14 +1,13 @@
 {
- "code": 67,
- "name": "6.7",
+ "code": 68,
+ "name": "6.8",
  "min": 23,
- "file": "RIVN-6.7.apk",
- "size": 761141,
- "sha256": "87db7aaf16792d5ff7091988355895b7e15c93a24b61397f2004a86990927ac5",
+ "file": "RIVN-6.8.apk",
+ "size": 769515,
+ "sha256": "3d70e2043d589bb7434407b28f448b68d1feba6f57d652b0144a0fa510bddf1b",
  "notes": [
-  "Hold the RIVN icon on your home screen to start your next workout, pick another one or log your weight.",
-  "Adding an exercise is easier: typos and short names work, the ones you do most come first, and you can tap a body part.",
-  "About 60 more exercises to choose from, each with how it’s done.",
-  "Search stays in view while you scroll."
+  "A new page after your workout: what you lifted, your new bests and what they were before, your week and your level.",
+  "The colours in a finished workout are explained right under it.",
+  "New habit: tap a ready-made one, or type a name. Numbers only if you count something."
  ]
 }
