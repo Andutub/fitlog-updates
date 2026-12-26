@@ -1,13 +1,13 @@
 {
- "code": 80,
- "name": "8.0",
+ "code": 81,
+ "name": "8.1",
  "min": 23,
- "file": "RIVN-8.0.apk",
- "size": 823554,
- "sha256": "30f7c467385ae071191a3ab7205213c5bc52fa5f9b4bf7b2fed6419007728584",
+ "file": "RIVN-8.1.apk",
+ "size": 827711,
+ "sha256": "6ef09e8024a257f49fa4c2342e817d52c7980504504336e30b785768229b8b9c",
  "notes": [
-  "Every design now has something that’s yours: card backs in Deck, papers in Ledger, stones in Mosaic, hole shapes in Punch, day marks in Simple. Each new title brings the next one.",
-  "Pick yours under You, Awards, or in Settings, Look.",
-  "What you already reached is unlocked from the start, and nothing you picked is ever taken away."
+  "RIVN remembers your set-up: seat, back pad, pulley or hooks, for each exercise and gym. You see it while you lift.",
+  "Ready to train: see which muscles have recovered, in every design. Tap one that’s still sore and it rests until tomorrow.",
+  "The plates button now says what it is, and messages no longer cover the main button."
  ]
 }
