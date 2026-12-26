@@ -1,17 +1,14 @@
 {
- "code": 84,
- "name": "8.4",
+ "code": 85,
+ "name": "8.5",
  "min": 23,
- "file": "RIVN-8.4.apk",
- "size": 848439,
- "sha256": "6835df690fface48c233b59e79cc96b112babcbb9d25332b425cbcd1092aa9d5",
+ "file": "RIVN-8.5.apk",
+ "size": 865198,
+ "sha256": "cb8e2ba1d54c600c678daa866437be6b7928f356642e9098645f300948ce451d",
  "notes": [
-  "The Workout page is just your routines, and one main button: New routine. Tap a routine to see what's in it and what you did last time",
-  "Deck: your routines are a real deck. Stack it to see only the next one, or spread it out",
-  "Past workouts have a page of their own",
-  "Every page shows the main thing first. The rest are rows: tap one and only that one opens",
-  "Explore: everything extra as pictures in four groups, for you to discover",
-  "Exercises: what you did last time comes first",
-  "A new phone is set up one question at a time"
+  "Folders for your routines: make one, name it and put routines in it. Tap a folder to open or close it.",
+  "Explaining texts now wait behind a small i. Tap it when you want to know more.",
+  "Everything is easier to tell apart: rows have a picture, and the main button stands out from the rest.",
+  "A new You page in all five designs: your level, your best lifts and a showcase of three badges you pick yourself."
  ]
 }
