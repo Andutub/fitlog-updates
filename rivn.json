@@ -1,15 +1,14 @@
 {
- "code": 72,
- "name": "7.2",
+ "code": 73,
+ "name": "7.3",
  "min": 23,
- "file": "RIVN-7.2.apk",
+ "file": "RIVN-7.3.apk",
  "size": 794458,
- "sha256": "4d67b1e238d9693baccb108bb513c10a9222c6fb4c98b9a28cf224d099b0038b",
+ "sha256": "0fbcbcce33044f7353a2005b1b37e2f957637e658289cf434d018b1ff4693785",
  "notes": [
-  "A new title is a real moment now: you are dealt your own card, or handed a new badge, each design in its own way",
-  "Start a workout says which routine is next, how long it takes, and what the other choices do",
-  "The report tells you in plain words how often you trained, how much, and which muscles got nothing",
-  "Before and after and the photo timeline are now on your Photos page in every design",
-  "Charts write dates like 17 Oct, and say which line is which"
+  "Settings are easier to understand: “More” says what is behind it, and switches look the same everywhere",
+  "Photos: the page says only you see them, with a smaller preview, so everything fits",
+  "Habits explain their marks. On Mosaic, a day half done is half filled",
+  "Editing a habit has one Save button and shows what you did so far today"
  ]
 }
