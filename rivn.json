@@ -1,14 +1,15 @@
 {
- "code": 73,
- "name": "7.3",
+ "code": 74,
+ "name": "7.4",
  "min": 23,
- "file": "RIVN-7.3.apk",
- "size": 794458,
- "sha256": "0fbcbcce33044f7353a2005b1b37e2f957637e658289cf434d018b1ff4693785",
+ "file": "RIVN-7.4.apk",
+ "size": 798554,
+ "sha256": "fab8397dfd732640be3c003f0bee7b4d3f865d8f54981fb8da6882ae8939ec6d",
  "notes": [
-  "Settings are easier to understand: “More” says what is behind it, and switches look the same everywhere",
-  "Photos: the page says only you see them, with a smaller preview, so everything fits",
-  "Habits explain their marks. On Mosaic, a day half done is half filled",
-  "Editing a habit has one Save button and shows what you did so far today"
+  "Tap “Why 147.5?” in a workout to see where today’s weight comes from, or go back to last time’s",
+  "Warm-up shows which plates go on each side of the bar",
+  "Goals, places and the exercise editor say in plain words what they do",
+  "Friends: “Text” and “Train together” instead of “Words” and “Together”",
+  "Nothing gets cut off with large text during a workout"
  ]
 }
