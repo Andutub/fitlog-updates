@@ -1,13 +1,13 @@
 {
- "code": 81,
- "name": "8.1",
+ "code": 82,
+ "name": "8.2",
  "min": 23,
- "file": "RIVN-8.1.apk",
- "size": 827711,
- "sha256": "6ef09e8024a257f49fa4c2342e817d52c7980504504336e30b785768229b8b9c",
+ "file": "RIVN-8.2.apk",
+ "size": 831807,
+ "sha256": "3cf0a1a12e0c521bff651315a9e3689c2b16bef839a2eda6986d0358736c4552",
  "notes": [
-  "RIVN remembers your set-up: seat, back pad, pulley or hooks, for each exercise and gym. You see it while you lift.",
-  "Ready to train: see which muscles have recovered, in every design. Tap one that’s still sore and it rests until tomorrow.",
-  "The plates button now says what it is, and messages no longer cover the main button."
+  "Deck, tidied up: a finished workout is now one card for each exercise, with its name and weight. Each stack of chips is a set, the number on top is its reps.",
+  "Fixed: while you rest in Deck, some taps on the turning card did nothing. And no more “0 kg” when you haven’t set a weight.",
+  "The bottom bar, habits, history and your own card in Deck line up, and buttons look like buttons."
  ]
 }
