@@ -1,14 +1,14 @@
 {
- "code": 86,
- "name": "8.6",
+ "code": 87,
+ "name": "8.7",
  "min": 23,
- "file": "RIVN-8.6.apk",
- "size": 881828,
- "sha256": "74ae107e56ba648cf41145bf63896b05de4e8ba9a414c4771cca7d0b143cd2ce",
+ "file": "RIVN-8.7.apk",
+ "size": 886045,
+ "sha256": "cb134e70a700cb5b39a556ed93c0cc1a7116c530d6d3bafa31973e8413c2fdf9",
  "notes": [
-  "A shop: new colours, frames, titles, finish effects and extras for your design. You pay with coins you earn by training, never with money, and everything you've done so far already counts.",
-  "Try a colour on the whole app before you get it, or save up for something and see how many workouts are left.",
-  "New Awards page: the three badges you're nearest to, ten sets to complete, and seven secret ones to find.",
-  "14 more badges, and a proper moment when you earn one."
+  "A new Home: your week, your next workout with one big Start, today's habits and your last workout. That's all, and it fits on one screen.",
+  "Tap a habit once to log it. The message at the bottom takes it back.",
+  "The full exercise list and every set of your last workout are one tap away.",
+  "Ledger's Past workouts has a Feed you can swipe through, and Punch's week card is now under Habits."
  ]
 }
