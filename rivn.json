@@ -1,17 +1,17 @@
 {
- "code": 83,
- "name": "8.3",
+ "code": 84,
+ "name": "8.4",
  "min": 23,
- "file": "RIVN-8.3.apk",
- "size": 831807,
- "sha256": "fc8ec3837a6ea2ecb1a4beaf07e6025018f4fd209b89a3f9f15146362efb2e12",
+ "file": "RIVN-8.4.apk",
+ "size": 848439,
+ "sha256": "6835df690fface48c233b59e79cc96b112babcbb9d25332b425cbcd1092aa9d5",
  "notes": [
-  "Deck: the reps number only reacts where you see it. Tap it to type your reps",
-  "Calmer everywhere: Home shows your next workout, and habits only if you use them",
-  "The Workout page: your routines with a Start button. Everything extra is behind one button, More",
-  "Shorter menus during a workout: what you need often first, the rest under More",
-  "“How many more could you do?” comes once per exercise, after the last set (Settings, Workouts)",
-  "Finished workouts show names, weights and reps in every design",
-  "The names under the tabs always fit"
+  "The Workout page is just your routines, and one main button: New routine. Tap a routine to see what's in it and what you did last time",
+  "Deck: your routines are a real deck. Stack it to see only the next one, or spread it out",
+  "Past workouts have a page of their own",
+  "Every page shows the main thing first. The rest are rows: tap one and only that one opens",
+  "Explore: everything extra as pictures in four groups, for you to discover",
+  "Exercises: what you did last time comes first",
+  "A new phone is set up one question at a time"
  ]
 }
