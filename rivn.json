@@ -1,14 +1,14 @@
 {
- "code": 85,
- "name": "8.5",
+ "code": 86,
+ "name": "8.6",
  "min": 23,
- "file": "RIVN-8.5.apk",
- "size": 865198,
- "sha256": "cb8e2ba1d54c600c678daa866437be6b7928f356642e9098645f300948ce451d",
+ "file": "RIVN-8.6.apk",
+ "size": 881828,
+ "sha256": "74ae107e56ba648cf41145bf63896b05de4e8ba9a414c4771cca7d0b143cd2ce",
  "notes": [
-  "Folders for your routines: make one, name it and put routines in it. Tap a folder to open or close it.",
-  "Explaining texts now wait behind a small i. Tap it when you want to know more.",
-  "Everything is easier to tell apart: rows have a picture, and the main button stands out from the rest.",
-  "A new You page in all five designs: your level, your best lifts and a showcase of three badges you pick yourself."
+  "A shop: new colours, frames, titles, finish effects and extras for your design. You pay with coins you earn by training, never with money, and everything you've done so far already counts.",
+  "Try a colour on the whole app before you get it, or save up for something and see how many workouts are left.",
+  "New Awards page: the three badges you're nearest to, ten sets to complete, and seven secret ones to find.",
+  "14 more badges, and a proper moment when you earn one."
  ]
 }
