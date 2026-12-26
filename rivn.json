@@ -1,16 +1,15 @@
 {
- "code": 71,
- "name": "7.1",
+ "code": 72,
+ "name": "7.2",
  "min": 23,
- "file": "RIVN-7.1.apk",
+ "file": "RIVN-7.2.apk",
  "size": 794458,
- "sha256": "0f320e8c50edaab59b28e9c35b322d73e7ee1f854bfac391b1b35b39c544c37e",
+ "sha256": "4d67b1e238d9693baccb108bb513c10a9222c6fb4c98b9a28cf224d099b0038b",
  "notes": [
-  "A routine now shows each exercise with its symbol, what your first set will be, and which days you do it",
-  "A finished workout says what its colours and marks mean, in plain words",
-  "The plate calculator draws a real bar, and the plates slide on",
-  "Awards says about how many workouts are left to the next level, and what you will be called there",
-  "A logged set feels different in your hand in each design. You can switch it off in Settings, Look",
-  "Plainer words in the charts, and pages fit better with large text"
+  "A new title is a real moment now: you are dealt your own card, or handed a new badge, each design in its own way",
+  "Start a workout says which routine is next, how long it takes, and what the other choices do",
+  "The report tells you in plain words how often you trained, how much, and which muscles got nothing",
+  "Before and after and the photo timeline are now on your Photos page in every design",
+  "Charts write dates like 17 Oct, and say which line is which"
  ]
 }
