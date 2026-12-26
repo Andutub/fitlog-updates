@@ -1,13 +1,17 @@
 {
- "code": 82,
- "name": "8.2",
+ "code": 83,
+ "name": "8.3",
  "min": 23,
- "file": "RIVN-8.2.apk",
+ "file": "RIVN-8.3.apk",
  "size": 831807,
- "sha256": "3cf0a1a12e0c521bff651315a9e3689c2b16bef839a2eda6986d0358736c4552",
+ "sha256": "fc8ec3837a6ea2ecb1a4beaf07e6025018f4fd209b89a3f9f15146362efb2e12",
  "notes": [
-  "Deck, tidied up: a finished workout is now one card for each exercise, with its name and weight. Each stack of chips is a set, the number on top is its reps.",
-  "Fixed: while you rest in Deck, some taps on the turning card did nothing. And no more “0 kg” when you haven’t set a weight.",
-  "The bottom bar, habits, history and your own card in Deck line up, and buttons look like buttons."
+  "Deck: the reps number only reacts where you see it. Tap it to type your reps",
+  "Calmer everywhere: Home shows your next workout, and habits only if you use them",
+  "The Workout page: your routines with a Start button. Everything extra is behind one button, More",
+  "Shorter menus during a workout: what you need often first, the rest under More",
+  "“How many more could you do?” comes once per exercise, after the last set (Settings, Workouts)",
+  "Finished workouts show names, weights and reps in every design",
+  "The names under the tabs always fit"
  ]
 }
