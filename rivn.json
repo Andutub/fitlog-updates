@@ -1,13 +1,14 @@
 {
- "code": 66,
- "name": "6.6",
+ "code": 67,
+ "name": "6.7",
  "min": 23,
- "file": "RIVN-6.6.apk",
- "size": 756985,
- "sha256": "765b2d590762a48399e26f84a58def72f5f6cdbb88f72050220c252a11ee4836",
+ "file": "RIVN-6.7.apk",
+ "size": 761141,
+ "sha256": "87db7aaf16792d5ff7091988355895b7e15c93a24b61397f2004a86990927ac5",
  "notes": [
-  "Deleted something by mistake? Tap Undo. It works for workouts, routines, habits, gyms, photos and a workout you discard.",
-  "On long pages the main button stays at the bottom, in reach of your thumb.",
-  "Numbers, plates and dates fit better on small phones."
+  "Hold the RIVN icon on your home screen to start your next workout, pick another one or log your weight.",
+  "Adding an exercise is easier: typos and short names work, the ones you do most come first, and you can tap a body part.",
+  "About 60 more exercises to choose from, each with how it’s done.",
+  "Search stays in view while you scroll."
  ]
 }
