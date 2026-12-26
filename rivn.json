@@ -1,15 +1,15 @@
 {
- "code": 74,
- "name": "7.4",
+ "code": 75,
+ "name": "7.5",
  "min": 23,
- "file": "RIVN-7.4.apk",
- "size": 798554,
- "sha256": "fab8397dfd732640be3c003f0bee7b4d3f865d8f54981fb8da6882ae8939ec6d",
+ "file": "RIVN-7.5.apk",
+ "size": 802711,
+ "sha256": "7c214e145d23e88d338023abb639da1c17b9011bfea89b88400a9d76514d20a7",
  "notes": [
-  "Tap “Why 147.5?” in a workout to see where today’s weight comes from, or go back to last time’s",
-  "Warm-up shows which plates go on each side of the bar",
-  "Goals, places and the exercise editor say in plain words what they do",
-  "Friends: “Text” and “Train together” instead of “Words” and “Together”",
-  "Nothing gets cut off with large text during a workout"
+  "Your month as a short story: when a month is over it waits on Home, and any month opens from Report. Each design closes it in its own way",
+  "Supersets, stuck exercises and the kinds of sets now say what they are",
+  "The camera and the PIN page can be read in every design, and the shutter looks like one",
+  "Ledger: a new best no longer prints over last time’s numbers",
+  "The dates under charts don’t touch"
  ]
 }
