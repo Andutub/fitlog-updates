@@ -1,15 +1,16 @@
 {
- "code": 90,
- "name": "9.0",
+ "code": 91,
+ "name": "9.1",
  "min": 23,
- "file": "RIVN-9.0.apk",
- "size": 953493,
- "sha256": "5a348be5c40058e6e5ddc559c88b38a8e1506d2e62bce5365d3ddbdadafb58b3",
+ "file": "RIVN-9.1.apk",
+ "size": 957712,
+ "sha256": "536353d7a204fc75ffe88527f33131a9485088f6644a3a5cdfb566dd0d17a247",
  "notes": [
-  "The notification says what you did last time, right next to the set you're on",
-  "Editing a routine shows each exercise with its figure, in the style of your theme",
-  "Progress starts simple: one number, and the choices appear once there's something to choose",
-  "Ledger rings the days you trained instead of smudging them",
-  "Weights on Deck's cards no longer cover the figure"
+  "Every page has its own colour and sign: Awards, Shop, Report, Progress, Past workouts, Photos and Body weight. You always see where you are. Home, Workout and Habits keep the colour you picked",
+  "The way into a page already shows its colour",
+  "Buttons look like buttons: the main one is filled, the others have an outline. Panels stand out from the page",
+  "The tab you are on is a solid block, and a switch that is on is full while one that is off is empty",
+  "Every page in Settings shows its symbol next to its name",
+  "Rather have one colour everywhere? Settings, Look, A colour for each page"
  ]
 }
