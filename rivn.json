@@ -1,14 +1,14 @@
 {
- "code": 77,
- "name": "7.7",
+ "code": 78,
+ "name": "7.8",
  "min": 23,
- "file": "RIVN-7.7.apk",
- "size": 811026,
- "sha256": "a52399fb2343d50ea2dd7d323f2acf019d9a0a3837a441f8573d6ed9792e4ee5",
+ "file": "RIVN-7.8.apk",
+ "size": 815243,
+ "sha256": "bd14fdba4212cd0cac15aeb9dafd7dc1bdaae94aa1dbd306bf499449f2deaa37",
  "notes": [
-  "An exercise’s page now says what its colours mean.",
-  "New habits start without zeros, and a new plan is written in words: 3 sets of 8.",
-  "Ledger: whole names, and four habits fit side by side.",
-  "Punch: every exercise on the card has its name."
+  "Less time today: say how many minutes you have and the big lifts stay. Your routine keeps everything.",
+  "Skipped a muscle? The report adds an exercise for it in one tap.",
+  "How long a workout takes now comes from your own last ones.",
+  "Calendars say what each of their colours means."
  ]
 }
