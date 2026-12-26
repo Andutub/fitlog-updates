@@ -1,15 +1,16 @@
 {
- "code": 69,
- "name": "6.9",
+ "code": 70,
+ "name": "7.0",
  "min": 23,
- "file": "RIVN-6.9.apk",
- "size": 782049,
- "sha256": "d646f878705881a5c7fa18be3fe3cb312289308568b516ab23034f424dbe2bc6",
+ "file": "RIVN-7.0.apk",
+ "size": 790362,
+ "sha256": "74ff73ca8d495b79af61f8941f7eab61f10972dfcb0d81a8436e3317c6a63a6f",
  "notes": [
-  "Deck: every card shows its exercise in one bold symbol, and every rep is a poker chip. Red chips are more than last time.",
-  "52 clear exercise symbols instead of 21, in every list and every design.",
-  "Each design explains itself: short tips in your first sets, and a page with what the colours and marks mean (Settings, Look).",
-  "Practice workout: try the screens with 3 sets. Nothing is saved.",
-  "Plain names on buttons and tabs in every design."
+  "Every design opens a workout in its own way: tiles set in, lines written, cards dealt, a card clocked in",
+  "The page after a workout builds itself piece by piece, with the design’s own sound",
+  "Reach your week goal and it gets a seal, a stamp or a pile of chips",
+  "Your level has a name from each design’s world, like Dealer or Auditor",
+  "Tick the last habit of the day and they all answer",
+  "Small phones: Start on Home is never half hidden, and no button is cut off"
  ]
 }
