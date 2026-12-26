@@ -1,15 +1,14 @@
 {
- "code": 75,
- "name": "7.5",
+ "code": 76,
+ "name": "7.6",
  "min": 23,
- "file": "RIVN-7.5.apk",
- "size": 802711,
- "sha256": "7c214e145d23e88d338023abb639da1c17b9011bfea89b88400a9d76514d20a7",
+ "file": "RIVN-7.6.apk",
+ "size": 806930,
+ "sha256": "37e07e7e3c7b8a71bc394e64ebf051400595b1e4774702773a5c3a0841f6d9ff",
  "notes": [
-  "Your month as a short story: when a month is over it waits on Home, and any month opens from Report. Each design closes it in its own way",
-  "Supersets, stuck exercises and the kinds of sets now say what they are",
-  "The camera and the PIN page can be read in every design, and the shutter looks like one",
-  "Ledger: a new best no longer prints over last time’s numbers",
-  "The dates under charts don’t touch"
+  "While you rest, say how many more you could do and a small fact from your own log appears, like how many elephants you’ve lifted. Tap for the next one",
+  "Badges are now real things: medals, tiles that fill up, lines in the book, poker chips or a stamp card. Each shows its number and what’s missing",
+  "Punch: habit names are no longer cut on the week card",
+  "Long exercise names no longer run into the set number"
  ]
 }
