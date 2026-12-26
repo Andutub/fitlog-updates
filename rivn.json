@@ -1,13 +1,13 @@
 {
- "code": 79,
- "name": "7.9",
+ "code": 80,
+ "name": "8.0",
  "min": 23,
- "file": "RIVN-7.9.apk",
- "size": 819399,
- "sha256": "bb291ffb666d30267af9370883c5c1f5269707013c372861655e8ca6542d7e07",
+ "file": "RIVN-8.0.apk",
+ "size": 823554,
+ "sha256": "30f7c467385ae071191a3ab7205213c5bc52fa5f9b4bf7b2fed6419007728584",
  "notes": [
-  "On a rest day, Home says how far each muscle has recovered. Tap one for the whole story.",
-  "Short on time in the middle of a workout? Less time today keeps what you did and picks what matters from the rest.",
-  "A rest day in Deck shows its button in full again."
+  "Every design now has something that’s yours: card backs in Deck, papers in Ledger, stones in Mosaic, hole shapes in Punch, day marks in Simple. Each new title brings the next one.",
+  "Pick yours under You, Awards, or in Settings, Look.",
+  "What you already reached is unlocked from the start, and nothing you picked is ever taken away."
  ]
 }
