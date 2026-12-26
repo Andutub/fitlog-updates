@@ -1,13 +1,15 @@
 {
- "code": 89,
- "name": "8.9",
+ "code": 90,
+ "name": "9.0",
  "min": 23,
- "file": "RIVN-8.9.apk",
- "size": 949334,
- "sha256": "83d8dc45e1540e0e227705f1c83d007787733f990ea4be7993c57fa5e8604b6d",
+ "file": "RIVN-9.0.apk",
+ "size": 953493,
+ "sha256": "5a348be5c40058e6e5ddc559c88b38a8e1506d2e62bce5365d3ddbdadafb58b3",
  "notes": [
-  "Habits are simpler: today first, then your last 7 days.",
-  "Tap a habit to open its own page: today, the whole month, and how many days in a row.",
-  "Forgot a day? Tap it in the month to fix it. You can go back to earlier months too."
+  "The notification says what you did last time, right next to the set you're on",
+  "Editing a routine shows each exercise with its figure, in the style of your theme",
+  "Progress starts simple: one number, and the choices appear once there's something to choose",
+  "Ledger rings the days you trained instead of smudging them",
+  "Weights on Deck's cards no longer cover the figure"
  ]
 }
