@@ -1,14 +1,13 @@
 {
- "code": 88,
- "name": "8.8",
+ "code": 89,
+ "name": "8.9",
  "min": 23,
- "file": "RIVN-8.8.apk",
- "size": 945176,
- "sha256": "94e7cfbe5f9e3cb50073e483f12dc04182c2ac8102e2c0b4aa56cf26588a3926",
+ "file": "RIVN-8.9.apk",
+ "size": 949334,
+ "sha256": "83d8dc45e1540e0e227705f1c83d007787733f990ea4be7993c57fa5e8604b6d",
  "notes": [
-  "A new workout notification, simple like a music player: the exercise, a bar that runs, and one big button.",
-  "The big button shows your time left, or the set it logs. Beside it: 15 seconds or one rep, less or more.",
-  "Each theme has its own shapes, and you see your exercise's figure.",
-  "Buttons in the notification react more reliably during a rest."
+  "Habits are simpler: today first, then your last 7 days.",
+  "Tap a habit to open its own page: today, the whole month, and how many days in a row.",
+  "Forgot a day? Tap it in the month to fix it. You can go back to earlier months too."
  ]
 }
