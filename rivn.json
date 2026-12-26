@@ -1,16 +1,14 @@
 {
- "code": 91,
- "name": "9.1",
+ "code": 92,
+ "name": "9.2",
  "min": 23,
- "file": "RIVN-9.1.apk",
+ "file": "RIVN-9.2.apk",
  "size": 957712,
- "sha256": "536353d7a204fc75ffe88527f33131a9485088f6644a3a5cdfb566dd0d17a247",
+ "sha256": "d3777e70133cb45a135eaff17e49a0cdf115ba7137efc2f051381be6e4d74ffa",
  "notes": [
-  "Every page has its own colour and sign: Awards, Shop, Report, Progress, Past workouts, Photos and Body weight. You always see where you are. Home, Workout and Habits keep the colour you picked",
-  "The way into a page already shows its colour",
-  "Buttons look like buttons: the main one is filled, the others have an outline. Panels stand out from the page",
-  "The tab you are on is a solid block, and a switch that is on is full while one that is off is empty",
-  "Every page in Settings shows its symbol next to its name",
-  "Rather have one colour everywhere? Settings, Look, A colour for each page"
+  "Fixed: the menu behind the + on Friends had giant symbols",
+  "During a workout, what you did last time and what to aim for always fit on the line, also with large text on a small phone",
+  "Routines just say \"2 days ago\"",
+  "Small fixes: names and messages on Deck's cards are no longer cut off, Punch's Crew page has a proper title, Ledger marks the page you are on once"
  ]
 }
