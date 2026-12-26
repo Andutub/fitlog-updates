@@ -1,14 +1,14 @@
 {
- "code": 87,
- "name": "8.7",
+ "code": 88,
+ "name": "8.8",
  "min": 23,
- "file": "RIVN-8.7.apk",
- "size": 886045,
- "sha256": "cb134e70a700cb5b39a556ed93c0cc1a7116c530d6d3bafa31973e8413c2fdf9",
+ "file": "RIVN-8.8.apk",
+ "size": 945176,
+ "sha256": "94e7cfbe5f9e3cb50073e483f12dc04182c2ac8102e2c0b4aa56cf26588a3926",
  "notes": [
-  "A new Home: your week, your next workout with one big Start, today's habits and your last workout. That's all, and it fits on one screen.",
-  "Tap a habit once to log it. The message at the bottom takes it back.",
-  "The full exercise list and every set of your last workout are one tap away.",
-  "Ledger's Past workouts has a Feed you can swipe through, and Punch's week card is now under Habits."
+  "A new workout notification, simple like a music player: the exercise, a bar that runs, and one big button.",
+  "The big button shows your time left, or the set it logs. Beside it: 15 seconds or one rep, less or more.",
+  "Each theme has its own shapes, and you see your exercise's figure.",
+  "Buttons in the notification react more reliably during a rest."
  ]
 }
