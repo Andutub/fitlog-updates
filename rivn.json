@@ -1,14 +1,13 @@
 {
- "code": 92,
- "name": "9.2",
+ "code": 93,
+ "name": "9.3",
  "min": 23,
- "file": "RIVN-9.2.apk",
- "size": 957712,
- "sha256": "d3777e70133cb45a135eaff17e49a0cdf115ba7137efc2f051381be6e4d74ffa",
+ "file": "RIVN-9.3.apk",
+ "size": 957774,
+ "sha256": "f26dbbd40f48e4df8560899e01c6590425bb565011c07e5bfc01ed1b3267ca6a",
  "notes": [
-  "Fixed: the menu behind the + on Friends had giant symbols",
-  "During a workout, what you did last time and what to aim for always fit on the line, also with large text on a small phone",
-  "Routines just say \"2 days ago\"",
-  "Small fixes: names and messages on Deck's cards are no longer cut off, Punch's Crew page has a proper title, Ledger marks the page you are on once"
+  "Every page has a clear header now: its name on the left, one short number, and the buttons on the right",
+  "Each design has its own: a bar in Simple, tiles in Mosaic, a double line in Ledger, the table's edge in Deck, the folder's front in Punch",
+  "Save is a real button now when you edit a routine"
  ]
 }
