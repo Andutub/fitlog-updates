@@ -1,14 +1,14 @@
 {
- "code": 76,
- "name": "7.6",
+ "code": 77,
+ "name": "7.7",
  "min": 23,
- "file": "RIVN-7.6.apk",
- "size": 806930,
- "sha256": "37e07e7e3c7b8a71bc394e64ebf051400595b1e4774702773a5c3a0841f6d9ff",
+ "file": "RIVN-7.7.apk",
+ "size": 811026,
+ "sha256": "a52399fb2343d50ea2dd7d323f2acf019d9a0a3837a441f8573d6ed9792e4ee5",
  "notes": [
-  "While you rest, say how many more you could do and a small fact from your own log appears, like how many elephants you’ve lifted. Tap for the next one",
-  "Badges are now real things: medals, tiles that fill up, lines in the book, poker chips or a stamp card. Each shows its number and what’s missing",
-  "Punch: habit names are no longer cut on the week card",
-  "Long exercise names no longer run into the set number"
+  "An exercise’s page now says what its colours mean.",
+  "New habits start without zeros, and a new plan is written in words: 3 sets of 8.",
+  "Ledger: whole names, and four habits fit side by side.",
+  "Punch: every exercise on the card has its name."
  ]
 }
