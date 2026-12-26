@@ -1,14 +1,13 @@
 {
- "code": 78,
- "name": "7.8",
+ "code": 79,
+ "name": "7.9",
  "min": 23,
- "file": "RIVN-7.8.apk",
- "size": 815243,
- "sha256": "bd14fdba4212cd0cac15aeb9dafd7dc1bdaae94aa1dbd306bf499449f2deaa37",
+ "file": "RIVN-7.9.apk",
+ "size": 819399,
+ "sha256": "bb291ffb666d30267af9370883c5c1f5269707013c372861655e8ca6542d7e07",
  "notes": [
-  "Less time today: say how many minutes you have and the big lifts stay. Your routine keeps everything.",
-  "Skipped a muscle? The report adds an exercise for it in one tap.",
-  "How long a workout takes now comes from your own last ones.",
-  "Calendars say what each of their colours means."
+  "On a rest day, Home says how far each muscle has recovered. Tap one for the whole story.",
+  "Short on time in the middle of a workout? Less time today keeps what you did and picks what matters from the rest.",
+  "A rest day in Deck shows its button in full again."
  ]
 }
