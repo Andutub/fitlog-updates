@@ -1,13 +1,15 @@
 {
- "code": 68,
- "name": "6.8",
+ "code": 69,
+ "name": "6.9",
  "min": 23,
- "file": "RIVN-6.8.apk",
- "size": 769515,
- "sha256": "3d70e2043d589bb7434407b28f448b68d1feba6f57d652b0144a0fa510bddf1b",
+ "file": "RIVN-6.9.apk",
+ "size": 782049,
+ "sha256": "d646f878705881a5c7fa18be3fe3cb312289308568b516ab23034f424dbe2bc6",
  "notes": [
-  "A new page after your workout: what you lifted, your new bests and what they were before, your week and your level.",
-  "The colours in a finished workout are explained right under it.",
-  "New habit: tap a ready-made one, or type a name. Numbers only if you count something."
+  "Deck: every card shows its exercise in one bold symbol, and every rep is a poker chip. Red chips are more than last time.",
+  "52 clear exercise symbols instead of 21, in every list and every design.",
+  "Each design explains itself: short tips in your first sets, and a page with what the colours and marks mean (Settings, Look).",
+  "Practice workout: try the screens with 3 sets. Nothing is saved.",
+  "Plain names on buttons and tabs in every design."
  ]
 }
