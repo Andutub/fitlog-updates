@@ -1,13 +1,17 @@
 {
- "code": 93,
- "name": "9.3",
+ "code": 94,
+ "name": "9.4.0",
  "min": 23,
- "file": "RIVN-9.3.apk",
- "size": 957774,
- "sha256": "f26dbbd40f48e4df8560899e01c6590425bb565011c07e5bfc01ed1b3267ca6a",
+ "file": "RIVN-9.4.0.apk",
+ "size": 965966,
+ "sha256": "94ba16b70cc006d7557b73045e29ed537d46f83ae2de1ff86aa4429b57f021f2",
  "notes": [
-  "Every page has a clear header now: its name on the left, one short number, and the buttons on the right",
-  "Each design has its own: a bar in Simple, tiles in Mosaic, a double line in Ledger, the table's edge in Deck, the folder's front in Punch",
-  "Save is a real button now when you edit a routine"
+  "Timed sets and rests beep loudly, also over your music",
+  "Phone locked? A timed set counts down in the notification and tells you when it's done",
+  "One Finish button at the top, in your colour. Tap an exercise's name to fold it or open it again",
+  "Train together and other extras are behind More. Your backup is in Settings",
+  "A friend's photo is at the top of your chat, and one tap opens their page",
+  "Past workouts keep your own colour, with every set lined up from the left",
+  "Update always gets the newest version first"
  ]
 }
